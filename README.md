@@ -19,7 +19,6 @@ Each 64×64 patch is described by hand-crafted features and classified with an S
 - **Split:** image-level 70 % train / 15 % validation / 15 % test, repeated for **3 random seeds (42, 43, 44)**. Splitting by image (not by patch) avoids leakage between sets.
 - **Patches:** 64×64 vessel patches around annotated ships; negatives are bright-clutter patches and random background patches.
 
-> The dataset itself is not included in this repository. Download SSDD separately and place it as described in the code.
 
 ## 3. Features (9-dimensional fused vector)
 
