@@ -1,0 +1,61 @@
+DATASET INSPECTION REPORT (generated from the files on disk)
+============================================================
+n_image_files: 4882
+n_xml_files: 2552
+stems_with_duplicate_images: 1160
+stems_with_duplicate_xml: 1160
+images_without_xml: 10
+xml_without_image: 0
+n_paired: 1160
+degenerate_boxes_dropped: 0
+images_with_zero_boxes: 0
+
+image sizes (w x h) -> count:
+width  height
+500    359       8
+       327       8
+       351       7
+       353       6
+503    325       6
+500    378       6
+       300       6
+       320       5
+       363       5
+       330       5
+
+channels: {3: 1160} | dtypes: {'uint8': 1160}
+annotation formats: {'bndbox': 2587} | labels: {'ship': 2587}
+ships per image:
+count    1160.000000
+mean        2.230172
+std         2.606414
+min         1.000000
+25%         1.000000
+50%         1.000000
+75%         2.000000
+max        29.000000
+
+box width/height (px):
+                 w            h
+count  2587.000000  2587.000000
+mean     34.236181    38.406262
+std      35.156114    33.220269
+min       4.000000     4.000000
+25%      13.000000    17.000000
+50%      22.000000    28.000000
+75%      40.000000    49.000000
+max     384.000000   308.000000
+
+images where XML size != real size: 0
+
+intensity summary (mean over 300 sampled images):
+mean               41.755321
+std                28.636038
+p1                  8.765400
+p99               136.611500
+min                 4.663333
+max               255.000000
+frac_saturated      0.008973
+frac_zero           0.030088
+
+NOTE: no scene/acquisition metadata is read; images from the same original scene cannot be grouped.

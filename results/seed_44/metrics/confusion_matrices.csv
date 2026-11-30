@@ -1,0 +1,13 @@
+experiment,split,tn,fp,fn,tp
+exp1_baseline_stat_rbf,val,285,23,4,304
+exp1_baseline_stat_rbf,test,321,30,8,343
+exp2_fusion_rbf,val,294,14,4,304
+exp2_fusion_rbf,test,335,16,9,342
+exp3_fusion_linear,val,275,33,3,305
+exp3_fusion_linear,test,311,40,4,347
+exp5_pca_rbf,val,287,21,1,307
+exp5_pca_rbf,test,316,35,8,343
+exp4_fusion_rbf_hnm,val,299,9,10,298
+exp4_fusion_rbf_hnm,test,344,7,20,331
+ctrl_random_negatives,val,299,9,6,302
+ctrl_random_negatives,test,339,12,10,341

@@ -1,0 +1,29 @@
+Confusion matrix: exp1_baseline_stat_rbf  (val set)
+                    Pred non-vessel  Pred vessel
+True non-vessel                 402           39   (TN, FP)
+True vessel                      17          424   (FN, TP)
+
+Confusion matrix: exp2_fusion_rbf  (val set)
+                    Pred non-vessel  Pred vessel
+True non-vessel                 422           19   (TN, FP)
+True vessel                      20          421   (FN, TP)
+
+Confusion matrix: exp3_fusion_linear  (val set)
+                    Pred non-vessel  Pred vessel
+True non-vessel                 381           60   (TN, FP)
+True vessel                       8          433   (FN, TP)
+
+Confusion matrix: exp5_pca_rbf  (val set)
+                    Pred non-vessel  Pred vessel
+True non-vessel                 399           42   (TN, FP)
+True vessel                       7          434   (FN, TP)
+
+Confusion matrix: exp4_fusion_rbf_hnm  (val set)
+                    Pred non-vessel  Pred vessel
+True non-vessel                 432            9   (TN, FP)
+True vessel                      52          389   (FN, TP)
+
+Confusion matrix: ctrl_random_negatives  (val set)
+                    Pred non-vessel  Pred vessel
+True non-vessel                 418           23   (TN, FP)
+True vessel                      19          422   (FN, TP)
