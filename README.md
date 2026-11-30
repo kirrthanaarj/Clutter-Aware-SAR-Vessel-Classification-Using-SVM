@@ -70,10 +70,9 @@ Counts are in `run_info.json`. Mining is an established technique (e.g. Dalal & 
 
 **Evaluation.** Accuracy, precision, recall, F1, FPR, confusion matrix, ROC-AUC, average precision on the identical test patches for all experiments.
 ROC/PR use SVM decision scores. Stability: 3 seeds (different splits *and* patches) + an **image-level paired bootstrap** (Exp 4 − Exp 2, 95 % interval) in `bootstrap_exp4_minus_exp2.csv`.
-Claim improvement only if the interval excludes 0 and the seeds agree; otherwise say "no reliable difference".
 Optional control: set `RUN_RANDOM_NEGATIVE_CONTROL = True` in `config.py` to add the *same number* of random (non-mined) pool negatives, separating "more negatives" from "hard negatives".
 
-## 5. Limitations (write these in your report)
+## 5. Limitations 
 - Patch classification with pre-located candidates is much easier than detection; results do **not** show detection performance.
 - Class balance (1:1 by default, `NEG_PER_POS`) is artificial; real scenes have far more background, so real-world precision would be lower. Try ratios such as 3:1 for val/test as a sensitivity study.
 - SSDD images are crops of larger scenes and no scene metadata is read; crops from one scene may land in different splits (residual leakage that image-level splitting cannot detect).
